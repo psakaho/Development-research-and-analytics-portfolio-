@@ -1,2 +1,14 @@
 # Development-research-and-analytics-portfolio-
-A collection of selected data analytics, statistical analysis, and data visualization projects developed across project development, research, public health, and policy.
+PEREZ SEMEH AKAHO
+
+MEAL | Research | Data Analytics | Public Health | Health Systems 
+
+About Me
+Professional Focus
+Technical Skills
+Featured Projects
+Research & Policy
+Professional Experience
+Education
+Certifications
+Contact
